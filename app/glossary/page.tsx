@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { getMediaAssetById } from "../data/media";
 import GlossaryExplorer from "./GlossaryExplorer";
 import { getPreviewCategory, getPreviewTopicTermIds, glossaryTopics, previewGlossaryTerms } from "./glossary-data";
 import styles from "./glossary.module.css";
@@ -17,6 +18,9 @@ export const metadata: Metadata = {
 };
 
 export default function GlossaryPage() {
+  const heroMedia = getMediaAssetById("media:illustration:coffee-journey");
+  const heroMobile = heroMedia?.variants.find((variant) => variant.key === "mobile-640");
+  const heroTablet = heroMedia?.variants.find((variant) => variant.key === "content-960");
   const topics = glossaryTopics.map((topic) => ({
     id: topic.id,
     label: topic.label,
@@ -46,6 +50,22 @@ export default function GlossaryPage() {
             <strong>۵ از ۸</strong>
             <p>مدخل برای پیش‌نمایش داخلی آماده است؛ سه مدخل دیگر تا رفع ابهام علمی نمایش داده نمی‌شوند.</p>
           </aside>
+          {heroMedia && (
+            <figure className={styles.heroMedia}>
+              <picture>
+                {heroMobile && <source media="(max-width: 700px)" srcSet={heroMobile.path} />}
+                {heroTablet && <source media="(max-width: 1100px)" srcSet={heroTablet.path} />}
+                <img
+                  src={heroMedia.path}
+                  width={heroMedia.width}
+                  height={heroMedia.height}
+                  alt={heroMedia.alt["fa-IR"]}
+                  fetchPriority="high"
+                />
+              </picture>
+              <figcaption>تصویر آموزشی تولیدشده برای Preview؛ در انتظار تأیید حقوق و بازبینی رسانه.</figcaption>
+            </figure>
+          )}
         </section>
         <GlossaryExplorer terms={previewGlossaryTerms} topics={topics} categories={categories} />
       </main>
