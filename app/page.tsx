@@ -1,5 +1,6 @@
 import BrewCalculator from "./components/BrewCalculator";
 import { brewMethods, featuredCoffee, learningSteps } from "./data/content";
+import Link from "next/link";
 
 function BeanMark() {
   return <span className="bean-mark" aria-hidden="true"><i /></span>;
@@ -12,6 +13,7 @@ export default function HomePage() {
         <a className="brand" href="#top" aria-label="بحار، صفحه اصلی"><BeanMark /><span><strong>بحار</strong><small>راهنمای قهوه</small></span></a>
         <nav aria-label="ناوبری اصلی">
           <a className="active" href="#learn">یادگیری</a>
+          <Link href="/glossary">دانشنامه</Link>
           <a href="#brew">دم‌آوری</a>
           <a href="#discover">کشف</a>
         </nav>
