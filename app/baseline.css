@@ -1,0 +1,40 @@
+:root { --focus-ring: #7b3f24; }
+
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+
+input,
+output,
+.ltr-value,
+.brew-card dd,
+.water-result strong {
+  font-variant-numeric: tabular-nums;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline-color: var(--focus-ring);
+}
+
+.hero-art::before {
+  background: rgba(181, 107, 62, 0.72);
+}
+
+.method-icon {
+  background: #9b5a3c;
+}
+
+@media (max-width: 850px) {
+  .site-header nav {
+    inset-block-end: max(12px, env(safe-area-inset-bottom));
+    background: var(--paper);
+    backdrop-filter: none;
+  }
+}
+
+@media (max-width: 560px) {
+  footer {
+    padding-block-end: calc(100px + env(safe-area-inset-bottom));
+  }
+}
