@@ -18,7 +18,8 @@
     "@fontsource/vazirmatn": "^5.2.8",
     "next": "16.2.6",
     "react": "19.2.6",
-    "react-dom": "19.2.6"
+    "react-dom": "19.2.6",
+    "zod": "4.4.3"
   },
   "devDependencies": {
     "@types/node": "22.19.19",
