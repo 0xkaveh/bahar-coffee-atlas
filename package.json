@@ -8,10 +8,11 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build --webpack",
+    "build": "node scripts/assert-public-media.mjs && next build --webpack",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "lint": "eslint app",
+    "validate:media": "node --experimental-strip-types scripts/validate-media.mjs app/data/media-manifest.json",
     "test": "npm run typecheck && node --experimental-strip-types --test tests/*.test.mjs"
   },
   "dependencies": {

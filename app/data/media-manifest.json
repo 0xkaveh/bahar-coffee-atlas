@@ -1,0 +1,207 @@
+{
+  "manifestVersion": 1,
+  "updatedAt": "2026-07-17T14:00:42.426Z",
+  "assets": [
+    {
+      "id": "media:illustration:coffee-journey",
+      "entityType": "media_asset",
+      "schemaVersion": 1,
+      "revisionNumber": 1,
+      "provenance": {
+        "origin": "generated_then_reviewed",
+        "sourceSystem": "openai-imagegen-built-in",
+        "externalRef": "imagegen:exec-8f5dbad0-75c5-461f-bace-98fb2802bddd",
+        "createdByActorId": "actor:visual-content-agent",
+        "createdAt": "2026-07-17T14:00:42.426Z",
+        "updatedByActorId": "actor:visual-content-agent",
+        "updatedAt": "2026-07-17T14:00:42.426Z"
+      },
+      "kind": "illustration",
+      "role": "hero",
+      "path": "/media/education/coffee-journey-1440.webp",
+      "alt": {
+        "fa-IR": "دانه سبز و برشته، آسیاب دستی، ابزار دم‌آوری و یک فنجان قهوه روی سطح روشن",
+        "en": "Green and roasted coffee beans, a hand grinder, brewer, and a cup on a light surface"
+      },
+      "rightsStatus": "pending",
+      "rightsOwner": "Bahar Coffee project",
+      "license": {
+        "code": "all_rights_reserved",
+        "label": "در انتظار تأیید حقوق استفاده پروژه بحار"
+      },
+      "rightsEvidence": {
+        "basis": "generated",
+        "proofRef": "docs/media-generation-prompts.md#مسیر-دانه-تا-فنجان",
+        "allowedUses": ["editorial"],
+        "territory": "worldwide-web",
+        "consentRefs": []
+      },
+      "source": {
+        "type": "generated_then_reviewed",
+        "locator": "imagegen:exec-8f5dbad0-75c5-461f-bace-98fb2802bddd",
+        "credit": {
+          "fa-IR": "تولید تصویری داخلی اطلس قهوه بحار",
+          "en": "Bahar Coffee Atlas internal visual generation"
+        }
+      },
+      "mimeType": "image/webp",
+      "width": 1440,
+      "height": 810,
+      "checksumSha256": "3234e1b92fe6a692953af8459bd3db044fb913cd35bdd25ef222913baa722a90",
+      "byteSize": 40978,
+      "lifecycle": {
+        "status": "in_review",
+        "ownerActorId": "actor:visual-content-agent"
+      },
+      "review": { "status": "required" },
+      "variants": [
+        {
+          "key": "content-960",
+          "path": "/media/education/coffee-journey-960.webp",
+          "mimeType": "image/webp",
+          "width": 960,
+          "height": 540,
+          "checksumSha256": "3e07d2ba8a7c41f033d7d5478936abe6f8b7223088c9e8750e83b1f4168add25",
+          "byteSize": 18014
+        },
+        {
+          "key": "mobile-640",
+          "path": "/media/education/coffee-journey-640.webp",
+          "mimeType": "image/webp",
+          "width": 640,
+          "height": 360,
+          "checksumSha256": "560321b47a6800a1a56182b59c7b68fcd1e404e345e33ae38552898221859f4b",
+          "byteSize": 8654
+        }
+      ]
+    },
+    {
+      "id": "media:illustration:dose-ratio",
+      "entityType": "media_asset",
+      "schemaVersion": 1,
+      "revisionNumber": 1,
+      "provenance": {
+        "origin": "generated_then_reviewed",
+        "sourceSystem": "openai-imagegen-built-in",
+        "externalRef": "imagegen:exec-d47c2475-93ca-4143-95fb-ff1b6160b9f8",
+        "createdByActorId": "actor:visual-content-agent",
+        "createdAt": "2026-07-17T14:00:42.426Z",
+        "updatedByActorId": "actor:visual-content-agent",
+        "updatedAt": "2026-07-17T14:00:42.426Z"
+      },
+      "kind": "illustration",
+      "role": "inline",
+      "path": "/media/education/dose-ratio-960.webp",
+      "alt": {
+        "fa-IR": "قهوه آسیاب‌شده در ظرفی روی ترازو، کنار پارچ آب برای نمایش اجزای نسبت دم‌آوری",
+        "en": "Ground coffee in a cup on a scale beside a water carafe, showing the parts of brew ratio"
+      },
+      "rightsStatus": "pending",
+      "rightsOwner": "Bahar Coffee project",
+      "license": {
+        "code": "all_rights_reserved",
+        "label": "در انتظار تأیید حقوق استفاده پروژه بحار"
+      },
+      "rightsEvidence": {
+        "basis": "generated",
+        "proofRef": "docs/media-generation-prompts.md#دوز-و-نسبت-دم‌آوری",
+        "allowedUses": ["editorial"],
+        "territory": "worldwide-web",
+        "consentRefs": []
+      },
+      "source": {
+        "type": "generated_then_reviewed",
+        "locator": "imagegen:exec-d47c2475-93ca-4143-95fb-ff1b6160b9f8",
+        "credit": {
+          "fa-IR": "تولید تصویری داخلی اطلس قهوه بحار",
+          "en": "Bahar Coffee Atlas internal visual generation"
+        }
+      },
+      "mimeType": "image/webp",
+      "width": 960,
+      "height": 720,
+      "checksumSha256": "f8eb610c0c42eea15c592344981954f7e196e42704c7f17da85e231d5dfaf343",
+      "byteSize": 22902,
+      "lifecycle": {
+        "status": "in_review",
+        "ownerActorId": "actor:visual-content-agent"
+      },
+      "review": { "status": "required" },
+      "variants": [
+        {
+          "key": "compact-640",
+          "path": "/media/education/dose-ratio-640.webp",
+          "mimeType": "image/webp",
+          "width": 640,
+          "height": 480,
+          "checksumSha256": "c50111402a7793cc429ad9a9a770bd1b3c8506a29532b18503eb3311a1e20803",
+          "byteSize": 10368
+        }
+      ]
+    },
+    {
+      "id": "media:illustration:grind-sizes",
+      "entityType": "media_asset",
+      "schemaVersion": 1,
+      "revisionNumber": 1,
+      "provenance": {
+        "origin": "generated_then_reviewed",
+        "sourceSystem": "openai-imagegen-built-in",
+        "externalRef": "imagegen:exec-aa1c0e54-9098-4c9a-b242-2c4492f7d24b",
+        "createdByActorId": "actor:visual-content-agent",
+        "createdAt": "2026-07-17T14:00:42.426Z",
+        "updatedByActorId": "actor:visual-content-agent",
+        "updatedAt": "2026-07-17T14:00:42.426Z"
+      },
+      "kind": "illustration",
+      "role": "inline",
+      "path": "/media/education/grind-sizes-960.webp",
+      "alt": {
+        "fa-IR": "سه نمونه قهوه با آسیاب درشت، متوسط و ریز در کنار یکدیگر",
+        "en": "Three coffee samples with coarse, medium, and fine grind sizes side by side"
+      },
+      "rightsStatus": "pending",
+      "rightsOwner": "Bahar Coffee project",
+      "license": {
+        "code": "all_rights_reserved",
+        "label": "در انتظار تأیید حقوق استفاده پروژه بحار"
+      },
+      "rightsEvidence": {
+        "basis": "generated",
+        "proofRef": "docs/media-generation-prompts.md#مقایسه-اندازه-آسیاب",
+        "allowedUses": ["editorial"],
+        "territory": "worldwide-web",
+        "consentRefs": []
+      },
+      "source": {
+        "type": "generated_then_reviewed",
+        "locator": "imagegen:exec-aa1c0e54-9098-4c9a-b242-2c4492f7d24b",
+        "credit": {
+          "fa-IR": "تولید تصویری داخلی اطلس قهوه بحار",
+          "en": "Bahar Coffee Atlas internal visual generation"
+        }
+      },
+      "mimeType": "image/webp",
+      "width": 960,
+      "height": 720,
+      "checksumSha256": "0da5f75a7830ed0e90b7c5147f954ca4d2e6013168b6dec946dbf5c6ec1cb1b7",
+      "byteSize": 122714,
+      "lifecycle": {
+        "status": "in_review",
+        "ownerActorId": "actor:visual-content-agent"
+      },
+      "review": { "status": "required" },
+      "variants": [
+        {
+          "key": "compact-640",
+          "path": "/media/education/grind-sizes-640.webp",
+          "mimeType": "image/webp",
+          "width": 640,
+          "height": 480,
+          "checksumSha256": "723bdcfedfe7632f4eb7f3961d3a7a1092bce324187642cf8ce65abcaeca206e",
+          "byteSize": 40680
+        }
+      ]
+    }
+  ]
+}
