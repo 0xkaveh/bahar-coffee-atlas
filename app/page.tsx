@@ -1,5 +1,6 @@
 import BrewCalculator from "./components/BrewCalculator";
 import { brewMethods, featuredCoffee, learningSteps } from "./data/content";
+import { learningPreviewEnabled } from "./domain/learning/preview";
 import Link from "next/link";
 
 function BeanMark() {
@@ -7,12 +8,14 @@ function BeanMark() {
 }
 
 export default function HomePage() {
+  const showLearningPreview = learningPreviewEnabled();
+
   return (
     <>
       <header className="site-header">
         <a className="brand" href="#top" aria-label="بحار، صفحه اصلی"><BeanMark /><span><strong>بحار</strong><small>راهنمای قهوه</small></span></a>
         <nav aria-label="ناوبری اصلی">
-          <a className="active" href="#learn">یادگیری</a>
+          {showLearningPreview ? <Link className="active" href="/learn">یادگیری</Link> : <a className="active" href="#learn">یادگیری</a>}
           <Link href="/glossary">دانشنامه</Link>
           <a href="#brew">دم‌آوری</a>
           <a href="#discover">کشف</a>
@@ -27,7 +30,7 @@ export default function HomePage() {
             <h1>قهوه را بفهم.<br /><em>بهتر دم کن.</em></h1>
             <p>راهنمای فارسی و ساده‌ای برای شناخت قهوه، پیدا کردن ذائقه و ساختن یک فنجان بهتر.</p>
             <div className="hero-actions">
-              <a className="button primary" href="#learn">از صفر شروع کن</a>
+              {showLearningPreview ? <Link className="button primary" href="/learn">از صفر شروع کن</Link> : <a className="button primary" href="#learn">از صفر شروع کن</a>}
               <a className="button secondary" href="#brew">امروز چی دم کنم؟</a>
             </div>
             <div className="hero-proof" aria-label="ویژگی‌های راهنما">
@@ -42,9 +45,9 @@ export default function HomePage() {
         </section>
 
         <section id="learn" className="section learning-section" aria-labelledby="learn-title">
-          <div className="section-heading"><div><span className="eyebrow">مسیر پیشنهادی</span><h2 id="learn-title">قهوه از صفر</h2></div><p>سه قدم کوتاه برای اینکه با اطمینان انتخاب کنی و دم کنی.</p></div>
+          <div className="section-heading"><div><span className="eyebrow">مسیر پیشنهادی</span><h2 id="learn-title">قهوه از صفر</h2></div><p>نقشه‌ای ده‌درسی از گیاه و دانه تا دم‌آوری، چشیدن و ساختن یک فنجان تکرارپذیر.</p>{showLearningPreview ? <Link href="/learn">دیدن پیش‌نمایش مسیر ←</Link> : <span>در حال آماده‌سازی</span>}</div>
           <ol className="learning-grid">
-            {learningSteps.map((step) => <li key={step.number}><span>{step.number}</span><h3>{step.title}</h3><p>{step.text}</p><a href="#discover" aria-label={`شروع بخش ${step.title}`}>شروع <b aria-hidden="true">←</b></a></li>)}
+            {learningSteps.map((step) => <li key={step.number}><span>{step.number}</span><h3>{step.title}</h3><p>{step.text}</p>{showLearningPreview ? <Link href="/learn" aria-label={`پیش‌نمایش بخش ${step.title}`}>پیش‌نمایش <b aria-hidden="true">←</b></Link> : null}</li>)}
           </ol>
         </section>
 
